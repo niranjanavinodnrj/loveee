@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Hey Muthumani ❤️</title>
+
+<style>
+  body {
+    margin: 0;
+    height: 100vh;
+    background: linear-gradient(to top right, #ff9a9e, #fad0c4);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, sans-serif;
+    text-align: center;
+  }
+
+  h1 {
+    color: white;
+    margin-bottom: 20px;
+  }
+
+  button {
+    padding: 15px 25px;
+    font-size: 18px;
+    border-radius: 30px;
+    border: none;
+    background: #ff4d6d;
+    color: white;
+    cursor: pointer;
+  }
+
+  #message {
+    display: none;
+    margin-top: 25px;
+    font-size: 22px;
+    color: white;
+    max-width: 300px;
+    line-height: 1.5;
+  }
+</style>
+</head>
+
+<body>
+
+<h1>Hey Muthumani 💖</h1>
+
+<button onclick="playLove()">
+Tap to hear my heart 💗
+</button>
+
+<div id="message">
+Enik nine nthoram istham ahn enn engne express chynm enn enik arinjuda. Kazhinja 2-3 varsham aayittu enik ninte koode nadakkan bhayankara ishtam ahn. Ni ollappo njn bhayankara happy ahn.Pakshe last 1 yr enik bhayankara ishtamolla oru yr aarn karanm dhoore ahnellum ni ondallo and enik ath mathi.Ni ollappo enik vere bestfriend inte avishyam ondo muthumaniye...Ni pore..Ni alle oll enik nthum parayan..gossip adikkan.Enik last 2-3 yr aayittu olla ah ni lifelong venm(by the way practical aayittu chinthichallum enik ithe parayan ollu)<br>
+I love You❤️
+</div>
+
+<audio id="music">
+  <source src="music.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+function playLove() {
+  const music = document.getElementById("music");
+  const msg = document.getElementById("message");
+
+  music.play().catch(() => {});
+  msg.style.display = "block";
+}
+</script>
+
+</body>
+</html>
